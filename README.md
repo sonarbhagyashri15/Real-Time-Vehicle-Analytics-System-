@@ -176,14 +176,8 @@ Install the following software before running the project:
 Make sure the required Python packages and frontend dependencies are
 installed.
 
-### Step 1: Clone the Repository
 
-``` bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd <YOUR_PROJECT_FOLDER>
-```
-
-### Step 2: Set Up the Python Backend
+### Step 1: Set Up the Python Backend
 
 Open the backend folder:
 
@@ -207,7 +201,7 @@ pip install -r requirements.txt
 If your project does not contain a `requirements.txt` file, install the
 packages listed in your project's dependency list.
 
-### Step 3: Configure PostgreSQL
+### Step 2: Configure PostgreSQL
 
 1.  Start the PostgreSQL service.
 2.  Create the project database.
@@ -218,7 +212,7 @@ packages listed in your project's dependency list.
 
 Do not upload real database passwords or other secrets to GitHub.
 
-### Step 4: Set Up the React Frontend
+### Step 3: Set Up the React Frontend
 
 Open a new terminal and navigate to the frontend folder:
 
@@ -280,10 +274,9 @@ Real-Time-Vehicle-Analytics-System/
 +-- backend/
 |   +-- app.py
 |   +-- requirements.txt
-|   +-- database/
-|   +-- detection/
-|   +-- tracking/
-|   +-- uploads/
+|   +-- database.py
+|   +-- vehicle_detection.py
+|   +-- tracking.py
 |
 +-- frontend/
 |   +-- src/
@@ -291,7 +284,7 @@ Real-Time-Vehicle-Analytics-System/
 |   +-- package.json
 |
 +-- videos/
-|   +-- sample.mp4
+|   +-- traffic.mp4.mp4
 |
 +-- README.md
 ```
@@ -325,8 +318,3 @@ functionality.
 This project demonstrates the practical use of AI-based vehicle
 detection and tracking with a full-stack web application.
 
-## 14. Author
-
-**Name:** `<YOUR_NAME>`{=html}
-
-**GitHub:** `<YOUR_GITHUB_PROFILE_URL>`{=html}
