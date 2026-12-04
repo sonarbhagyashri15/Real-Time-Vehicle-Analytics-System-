@@ -1,0 +1,30 @@
+# Python virtual environment
+backend/venv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# React dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Video files
+videos/*.mp4
+*.mp4
+
+# YOLO model weights
+backend/*.pt
+
+# Environment secrets
+.env
+backend/.env
+frontend/.env
+
+# IDE
+.vscode/
+
+# Logs
+*.log
